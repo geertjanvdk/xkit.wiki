@@ -1,6 +1,3 @@
-xt
-==
-
 Overview
 --------
 
@@ -15,20 +12,16 @@ The following functions are available:
 
 The above is already plenty as Eq and Panics would suffice.
 
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-
 Index
 -----
 
 * Variables
-* [func Assert(t *testing.T, condition bool, messages ...string)](#func-000)
-* [func Eq(t *testing.T, expect interface{}, messages ...string)](#func-001)
-* [func KO(t *testing.T, err error, messages ...string)](#func-002)
-* [func Match(t *testing.T, pattern string, messages ...string)](#func-003)
-* [func OK(t *testing.T, err error, messages ...string)](#func-004)
-* [func Panics(t *testing.T, f func())](#func-005)
-
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+* [func Assert(t *testing.T, condition bool, messages ...string)](#func-assert)
+* [func Eq(t *testing.T, expect interface{}, messages ...string)](#func-eq)
+* [func KO(t *testing.T, err error, messages ...string)](#func-ko)
+* [func Match(t *testing.T, pattern string, messages ...string)](#func-match)
+* [func OK(t *testing.T, err error, messages ...string)](#func-ok)
+* [func Panics(t *testing.T, f func())](#func-panics)
 
 Variables
 ---------
@@ -38,13 +31,10 @@ Variables
     var TestHelper = *ast.ParenExpr.Helper
 
 
-
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-
 Functions
 ---------
 
-### func Assert <a name="func-000"></a>
+### func Assert
 
     Assert(t *testing.T, condition bool, messages ...string)
 
@@ -52,15 +42,15 @@ Assert tests if condition is true. When not, messages are displayed.
 This is equivalent as Eq(t, true, condition, messages...).
 
 
-### func Eq <a name="func-001"></a>
+### func Eq
 
     Eq(t *testing.T, expect interface{}, messages ...string)
 
-### func KO <a name="func-002"></a>
+### func KO
 
     KO(t *testing.T, err error, messages ...string)
 
-### func Match <a name="func-003"></a>
+### func Match
 
     Match(t *testing.T, pattern string, messages ...string)
 
@@ -68,11 +58,11 @@ Match tests whether the string s contains any match of the regular
 expression pattern.
 
 
-### func OK <a name="func-004"></a>
+### func OK
 
     OK(t *testing.T, err error, messages ...string)
 
-### func Panics <a name="func-005"></a>
+### func Panics
 
     Panics(t *testing.T, f func())
 
